@@ -1,0 +1,36 @@
+import { OnInit, AfterViewInit } from '@angular/core';
+import { GridItemData, GridLayoutConfig, GridEvent } from '../interfaces/grid.interface';
+import { GridLayoutComponent } from '../components/grid-layout/grid-layout.component';
+import * as i0 from "@angular/core";
+export declare class GridLayoutDemoComponent implements OnInit, AfterViewInit {
+    gridLayoutComponent: GridLayoutComponent;
+    gridConfig: Partial<GridLayoutConfig>;
+    gridItems: GridItemData[];
+    events: GridEvent[];
+    currentLayout: GridItemData[];
+    constructor();
+    ngOnInit(): void;
+    ngAfterViewInit(): void;
+    onItemChange(item: any, itemComponent: any): void;
+    onItemResize(item: any, itemComponent: any): void;
+    onItemInit(item: any, itemComponent: any): void;
+    private recalculateItemHeight;
+    onLayoutChange(items: GridItemData[]): void;
+    onItemEvent(event: GridEvent): void;
+    onConfigChange(config: GridLayoutConfig): void;
+    addNewItem(): void;
+    removeLastItem(): void;
+    toggleCollisionPrevention(): void;
+    toggleCompactType(): void;
+    exportLayout(): void;
+    resetLayout(): void;
+    getItemTitle(itemId: string): string;
+    getItemContent(itemId: string): string;
+    getTabContent(itemId: string, tabId: string): string;
+    getDashboardContent(): string;
+    getMaxContentExample(): string;
+    getCurrentTime(): string;
+    getDefaultTabContent(itemId: string, tabId: string): string;
+    static ɵfac: i0.ɵɵFactoryDeclaration<GridLayoutDemoComponent, never>;
+    static ɵcmp: i0.ɵɵComponentDeclaration<GridLayoutDemoComponent, "ds-grid-layout-demo", never, {}, {}, never, never, true, never>;
+}

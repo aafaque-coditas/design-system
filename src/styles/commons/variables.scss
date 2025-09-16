@@ -1,0 +1,5 @@
+@use "./colors" as *;
+@use "./sizes" as *;
+
+@forward "./colors";
+@forward "./sizes";

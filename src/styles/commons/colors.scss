@@ -1,0 +1,177 @@
+// Base Colors
+$blue-950: #0d2444;
+$blue-700: #1154a2;
+$green-400: #4cbf92;
+$white: #ffffff;
+$black: #000000;
+
+// Accent Colors
+$red-500: #fc3737;
+$yellow-400: #f7a528;
+$purple-500: #8d5ff2;
+$green-400: #4cbf92;
+
+// Font Colors
+$gray-950: hsl(0, 0%, 10%);
+
+// Extended Palettes
+// Font
+$font-50: #f6f6f6;
+$font-100: #e7e7e7;
+$font-200: #d1d1d1;
+$font-300: #b0b0b0;
+$font-400: #888888;
+$font-500: #6d6d6d;
+$font-600: #5d5d5d;
+$font-700: #4f4f4f;
+$font-800: #454545;
+$font-900: #3d3d3d;
+$font-950: #1a1a1a;
+
+// Gray
+$gray-50: #ffffff;
+$gray-100: #f5f5f5;
+$gray-200: #dcdcdc;
+$gray-300: #bdbdbd;
+$gray-400: #989898;
+$gray-500: #7c7c7c;
+$gray-600: #656565;
+$gray-700: #525252;
+$gray-800: #464646;
+$gray-900: #3d3d3d;
+$gray-950: #292929;
+
+// Neutral
+$neutral-50: #f6f7f9;
+$neutral-100: #eceef2;
+$neutral-200: #d5dae2;
+$neutral-300: #b0bac9;
+$neutral-400: #8595ab;
+$neutral-500: #5e6f87;
+$neutral-600: #516078;
+$neutral-700: #424e62;
+$neutral-800: #394353;
+$neutral-900: #333b47;
+$neutral-950: #22262f;
+
+// Blue
+$blue-50: #f1f7fe;
+$blue-100: #e2edfc;
+$blue-200: #bfdaf8;
+$blue-300: #87bbf2;
+$blue-400: #4799e9;
+$blue-500: #1f7cd8;
+$blue-600: #1261b7;
+$blue-700: #1154a2;
+$blue-800: #11437b;
+$blue-900: #143966;
+$blue-950: #0d2444;
+
+// Green
+$green-50: #eefbf5;
+$green-100: #d6f5e4;
+$green-200: #b1e9ce;
+$green-300: #7ed7b2;
+$green-400: #4cbf92;
+$green-500: #26a376;
+$green-600: #18835f;
+$green-700: #13694e;
+$green-800: #12533f;
+$green-900: #104435;
+$green-950: #08261e;
+
+// Red
+$red-50: #fff1f1;
+$red-100: #ffe0e0;
+$red-200: #ffc6c6;
+$red-300: #ff9e9e;
+$red-400: #ff6666;
+$red-500: #fc3737;
+$red-600: #ea1818;
+$red-700: #c51010;
+$red-800: #a21111;
+$red-900: #871515;
+$red-950: #4a0505;
+
+// Yellow
+$yellow-50: #fff9eb;
+$yellow-100: #fdecc8;
+$yellow-200: #fbd88c;
+$yellow-300: #f9bf53;
+$yellow-400: #f7a528;
+$yellow-500: #f1830f;
+$yellow-600: #d5600a;
+$yellow-700: #b1400c;
+$yellow-800: #903210;
+$yellow-900: #762a11;
+$yellow-950: #441304;
+
+// Purple
+$purple-50: #f5f3ff;
+$purple-100: #edeafd;
+$purple-200: #ded7fd;
+$purple-300: #c6b7fb;
+$purple-400: #a98ef7;
+$purple-500: #8d5ff2;
+$purple-600: #7e3fe8;
+$purple-700: #6f2dd4;
+$purple-800: #5d25b2;
+$purple-900: #4e2092;
+$purple-950: #301263;
+
+/*
+Color tokens
+*/
+
+$button-primary-default-bg: $blue-700;
+$button-primary-hover-bg: $blue-500;
+$button-primary-disabled-bg: $gray-400;
+$button-primary-pressed-bg: $blue-800;
+
+$button-primary-text-default: $white;
+$button-primary-text-disabled: $gray-200;
+
+// Secondary Button
+$button-secondary-default-bg: $white;
+$button-secondary-hover-bg: $blue-50;
+$button-secondary-disabled-bg: $white;
+
+$button-secondary-default-border: $blue-700;
+$button-secondary-hover-border: $blue-700;
+$button-secondary-disabled-border: $gray-400;
+
+$button-secondary-text-default: $blue-700;
+$button-secondary-text-hover: $blue-700;
+$button-secondary-text-disabled: $gray-400;
+
+// Tertiary Button
+$button-tertiary-hover-bg: $blue-50;
+$button-tertiary-text-default: $blue-700;
+$button-tertiary-text-hover: $blue-700;
+$button-tertiary-text-disabled: $gray-400;
+
+// Stroke
+$stroke-divider-default: $gray-200;
+$stroke-primary: $blue-700;
+$stroke-default: $gray-200;
+
+// Text
+$text-primary: $gray-950;
+$text-secondary: $gray-600;
+$text-tertiary: $gray-400;
+$text-paragraph: $gray-900;
+$text-inverse-primary: $white;
+$text-inverse-secondary: $gray-300;
+
+// Tooltip
+$tooltip-bg: $gray-950;
+$tooltip-text-primary: $white;
+$tooltip-text-secondary: $gray-300;
+
+// Status backgrounds
+$status-neutral-bg: $neutral-50;
+$status-blue-bg: $blue-50;
+$status-green-bg: $green-50;
+$status-red-bg: $red-50;
+$status-yellow-bg: $yellow-50;
+$status-purple-bg: $purple-50;

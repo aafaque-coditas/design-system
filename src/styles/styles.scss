@@ -1,0 +1,7 @@
+// Common styles
+
+@use "../styles/commons/variables" as *;
+
+// exports to use in other components on portal
+
+@forward "../styles/commons/variables";

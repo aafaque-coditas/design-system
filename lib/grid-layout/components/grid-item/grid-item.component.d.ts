@@ -1,0 +1,36 @@
+import { EventEmitter, ElementRef, OnInit, OnDestroy, AfterViewInit, ChangeDetectorRef, Renderer2 } from '@angular/core';
+import { GridsterConfig } from 'angular-gridster2';
+import { GridItemData, GridItemTab } from '../../interfaces/grid.interface';
+import { GridLayoutService } from '../../services/grid-layout.service';
+import * as i0 from "@angular/core";
+export declare class GridItemComponent implements OnInit, OnDestroy, AfterViewInit {
+    private gridService;
+    private cdr;
+    private renderer;
+    item: GridItemData;
+    gridConfig: GridsterConfig;
+    tabChange: EventEmitter<string>;
+    itemElement: ElementRef<HTMLElement>;
+    contentElement: ElementRef<HTMLElement>;
+    private destroy$;
+    private resizeObserver;
+    activeTab: GridItemTab | null;
+    constructor(gridService: GridLayoutService, cdr: ChangeDetectorRef, renderer: Renderer2);
+    ngOnInit(): void;
+    ngAfterViewInit(): void;
+    ngOnDestroy(): void;
+    get itemClass(): any;
+    private setActiveTab;
+    onTabClick(tab: GridItemTab): void;
+    getTabContentHtml(): string;
+    private getTabContentFromDemo;
+    private generateFallbackContent;
+    private setupResizeObserver;
+    private calculateHeight;
+    private performHeightCalculation;
+    private triggerGridsterLayoutUpdate;
+    recalculateHeight(): void;
+    trackByTabId(index: number, tab: GridItemTab): string;
+    static ɵfac: i0.ɵɵFactoryDeclaration<GridItemComponent, never>;
+    static ɵcmp: i0.ɵɵComponentDeclaration<GridItemComponent, "ds-grid-item", never, { "item": { "alias": "item"; "required": false; }; "gridConfig": { "alias": "gridConfig"; "required": false; }; }, { "tabChange": "tabChange"; }, never, ["*"], true, never>;
+}

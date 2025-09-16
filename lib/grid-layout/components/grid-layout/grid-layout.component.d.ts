@@ -1,0 +1,38 @@
+import { EventEmitter, OnInit, OnDestroy, ChangeDetectorRef, QueryList } from '@angular/core';
+import { GridsterConfig } from 'angular-gridster2';
+import { GridLayoutConfig, GridItemData, GridLayoutState, GridEvent } from '../../interfaces/grid.interface';
+import { GridLayoutService } from '../../services/grid-layout.service';
+import { GridItemComponent } from '../grid-item/grid-item.component';
+import * as i0 from "@angular/core";
+export declare class GridLayoutComponent implements OnInit, OnDestroy {
+    private gridService;
+    private cdr;
+    gridItems: QueryList<GridItemComponent>;
+    config: Partial<GridLayoutConfig>;
+    items: GridItemData[];
+    autoHeight: boolean;
+    layoutChange: EventEmitter<GridItemData[]>;
+    itemEvent: EventEmitter<GridEvent>;
+    configChange: EventEmitter<GridLayoutConfig>;
+    private destroy$;
+    state: GridLayoutState;
+    gridsterConfig: GridsterConfig;
+    constructor(gridService: GridLayoutService, cdr: ChangeDetectorRef);
+    ngOnInit(): void;
+    ngOnDestroy(): void;
+    private setupGridsterEvents;
+    addItem(item: GridItemData): void;
+    removeItem(itemId: string): void;
+    updateItem(itemId: string, updates: Partial<GridItemData>): void;
+    setActiveTab(itemId: string, tabId: string): void;
+    updateConfig(newConfig: Partial<GridLayoutConfig>): void;
+    getLayout(): GridItemData[];
+    exportLayout(): string;
+    importLayout(layoutJson: string): void;
+    resetLayout(): void;
+    fitToContent(itemId?: string): void;
+    onTabChange(itemId: string, tabId: string): void;
+    trackByItemId(index: number, item: GridItemData): string;
+    static ɵfac: i0.ɵɵFactoryDeclaration<GridLayoutComponent, never>;
+    static ɵcmp: i0.ɵɵComponentDeclaration<GridLayoutComponent, "ds-grid-layout", never, { "config": { "alias": "config"; "required": false; }; "items": { "alias": "items"; "required": false; }; "autoHeight": { "alias": "autoHeight"; "required": false; }; }, { "layoutChange": "layoutChange"; "itemEvent": "itemEvent"; "configChange": "configChange"; }, never, ["*"], true, never>;
+}
